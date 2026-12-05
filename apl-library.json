@@ -1,0 +1,20 @@
+{
+  "name": "pytket_qiskit",
+  "package": "pytket-qiskit",
+  "version": "1.0.0",
+  "title": "مكتبة pytket_qiskit — مكتبة pytket للغة APL للغة APL",
+  "description": "مكتبة pytket للغة APL. كلمات عربية للغة APL تلف حزمة pytket.",
+  "entry": "pytket_qiskit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytket-qiskit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytket_qiskit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytket_qiskit"
+}
